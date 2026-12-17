@@ -1,0 +1,44 @@
+{
+	"geode": "4.4.0",
+	"gd": {
+		"win": "2.2074",
+		"android": "2.2074",
+		"mac": "2.2074",
+		"ios": "2.2074"
+	},
+	"id": "yourname.autodeco",
+	"name": "Auto Decorate",
+	"version": "v1.0.0",
+	"developer": "yourname",
+	"description": "Adds a button to the editor that automatically decorates blocks.",
+	"settings": {
+		"deco-id": {
+			"type": "int",
+			"name": "Decoration Object ID",
+			"description": "The object ID placed along block edges. Change this to any decoration you like.",
+			"default": 18,
+			"min": 1,
+			"max": 4500,
+			"control": { "input": true }
+		},
+		"chance": {
+			"type": "int",
+			"name": "Placement Chance (%)",
+			"description": "Chance that each open block edge gets a decoration.",
+			"default": 60,
+			"min": 0,
+			"max": 100,
+			"control": { "input": true, "slider": true }
+		},
+		"sides": {
+			"type": "bool",
+			"name": "Decorate Sides",
+			"default": true
+		},
+		"bottom": {
+			"type": "bool",
+			"name": "Decorate Undersides",
+			"default": false
+		}
+	}
+}
